@@ -7,8 +7,11 @@ from sympy.parsing.sympy_parser import (
     parse_expr, standard_transformations,
     implicit_multiplication_application, convert_xor
 )
-
-st.set_page_config(layout="wide")
+st.set_page_config(
+    page_title="EqGraph",
+    page_icon="📊",
+    layout="wide"
+)
 
 # ========== Setup ==========
 transformations = (standard_transformations + (implicit_multiplication_application, convert_xor))
